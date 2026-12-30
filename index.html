@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#090909">
+    <meta name="description" content="CINEMIX — Discover cinema. Share your taste. Find your people.">
+
+    <title>CINEMIX — Your Cinema Community</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- APPLICATION -->
+
+    <div class="app">
+
+        <!-- NAVIGATION -->
+
+        <header class="navbar">
+
+            <a href="#" class="logo">
+                CINE<span>MIX</span><i>.</i>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home" class="active">Home</a>
+                <a href="#explore">Explore</a>
+                <a href="#community">Community</a>
+                <a href="#library">My Library</a>
+            </nav>
+
+            <div class="nav-actions">
+
+                <button class="icon-button" aria-label="Search">
+                    ⌕
+                </button>
+
+                <button class="language-button" id="languageButton">
+                    EN
+                </button>
+
+                <button class="login-button" id="loginButton">
+                    Sign in
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main>
+
+            <!-- HERO SECTION -->
+
+            <section class="hero" id="home">
+
+                <div class="hero-content">
+
+                    <span class="eyebrow">
+                        YOUR WORLD OF CINEMA
+                    </span>
+
+                    <h1>
+                        Cinema is better<br>
+                        <span>when shared.</span>
+                    </h1>
+
+                    <p>
+                        Discover films, explore stories,
+                        share your taste and connect with
+                        people who see cinema like you do.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <button class="primary-button" id="exploreButton">
+                            Explore Cinema <span>→</span>
+                        </button>
+
+                        <button class="secondary-button" id="joinButton">
+                            Join CINEMIX
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="hero-overlay"></div>
+
+                <div class="hero-label">
+                    <span class="status-dot"></span>
+                    A COMMUNITY FOR CINEMA LOVERS
+                </div>
+
+            </section>
+
+
+            <!-- TRENDING MOVIES -->
+
+            <section class="content-section" id="explore">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">DISCOVER</span>
+                        <h2>Trending now</h2>
+                    </div>
+
+                    <a href="#explore" class="view-all">
+                        Explore all <span>→</span>
+                    </a>
+
+                </div>
+
+                <div class="movie-grid" id="trendingMovies">
+
+                    <div class="loading-state">
+                        <span class="loader"></span>
+                        <p>Preparing your cinema experience...</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- POPULAR TV SHOWS -->
+
+            <section class="content-section">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">SERIES</span>
+                        <h2>Popular TV shows</h2>
+                    </div>
+
+                    <a href="#explore" class="view-all">
+                        View all <span>→</span>
+                    </a>
+
+                </div>
+
+                <div class="movie-grid" id="popularTV">
+
+                    <div class="loading-state">
+                        <span class="loader"></span>
+                        <p>Loading television shows...</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- COMMUNITY -->
+
+            <section class="community-section" id="community">
+
+                <span class="section-label">MORE THAN MOVIES</span>
+
+                <h2>
+                    Find people who<br>
+                    <span>share your taste.</span>
+                </h2>
+
+                <p>
+                    Meet cinema lovers, discover new perspectives
+                    and build connections through the stories you love.
+                </p>
+
+                <button class="primary-button" id="communityButton">
+                    Discover the community →
+                </button>
+
+            </section>
+
+
+            <!-- LIBRARY -->
+
+            <section class="content-section" id="library">
+
+                <div class="section-heading">
+
+                    <div>
+                        <span class="section-label">YOUR COLLECTION</span>
+                        <h2>Your personal cinema</h2>
+                    </div>
+
+                </div>
+
+                <div class="library-placeholder">
+
+                    <div class="library-icon">▤</div>
+
+                    <h3>Your collection starts here.</h3>
+
+                    <p>
+                        Save your favorite films and shows,
+                        create watchlists and build your own
+                        cinema identity.
+                    </p>
+
+                    <button class="secondary-button" id="libraryButton">
+                        Create your library
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- FOOTER -->
+
+        <footer class="footer">
+
+            <a href="#" class="logo">
+                CINE<span>MIX</span><i>.</i>
+            </a>
+
+            <p>
+                Made for people who love cinema.
+            </p>
+
+            <span class="copyright">
+                © 2026 CINEMIX. All rights reserved.
+            </span>
+
+        </footer>
+
+    </div>
+
+
+    <!-- APPLICATION JAVASCRIPT -->
+
+    <script src="app.js"></script>
+
+</body>
+</html>
